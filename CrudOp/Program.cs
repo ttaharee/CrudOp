@@ -5,7 +5,7 @@ var builder = WebApplication.CreateBuilder(args);
 // Add services to the container.
 
 builder.Services.AddControllers();
-builder.Services.AddSingleton<EmployeeRepository>(); //-------- register Data ----------------
+builder.Services.AddSingleton<EmployeeRepository>();  //-------- register Data using Dependency Injection
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
 
